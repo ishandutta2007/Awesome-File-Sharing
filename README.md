@@ -164,6 +164,12 @@ Transparent, privacy-preserving, and self-hosted tools. These solutions eliminat
 - **Security & Protocol:** Zero-configuration LAN discovery (mDNS), TLS encryption, custom group pin codes.
 - **Key Highlights:** Built by the Linux Mint team for rapid, headache-free drag-and-drop file transfers across computers connected to the same local area network.
 
+### 17. [TossFox](https://github.com/sankhyanreyansh/tossfox) [![GitHub_Stars](https://img.shields.io/github/stars/sankhyanreyansh/tossfox?style=social&color=white)](https://github.com/sankhyanreyansh/tossfox/stargazers)
+- **Primary Focus:** Live file transfers between two browsers across devices and networks.
+- **Technology Stack:** JavaScript, WebRTC, WebSockets, Node.js or Cloudflare Workers.
+- **Security & Protocol:** Peers try a direct WebRTC data channel and can fall back to an encrypted WebSocket relay. The receiver verifies the file against the sender’s SHA-256 digest.
+- **Key Highlights:** [Pair by QR code or private link](https://tossfox.com/) to send files, folders or text without an account. Both browsers must stay online. The hosted relay shares a 1 GiB allowance across both directions per connection.
+
 ---
 
 ## 🎯 Decision Matrix: Choosing the Right Tool
